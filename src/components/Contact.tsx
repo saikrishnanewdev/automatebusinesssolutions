@@ -26,7 +26,7 @@ export default function Contact() {
     businessName: '',
     email: '',
     phone: '',
-    serviceType: 'Custom ERP Systems',
+    serviceType: 'Dynamic OMR Application',
     message: ''
   });
 
@@ -64,20 +64,17 @@ export default function Contact() {
       businessName: '',
       email: '',
       phone: '',
-      serviceType: 'Custom ERP Systems',
+      serviceType: 'Dynamic OMR Application',
       message: ''
     });
     setError(null);
     setSubmitted(false);
   };
 
-  // NOTE: id="contact" lives on the form below (not the section) so
-  // Contact buttons land exactly on the form, below the fixed navbar.
   return (
     <section className="py-space-12 bg-bg-light border-b border-border-medium">
       <div className="max-w-7xl mx-auto px-space-6 sm:px-space-8">
 
-        {/* Section Header */}
         <div className="text-left mb-space-10">
           <div className="text-xs font-semibold uppercase tracking-wider text-accent mb-space-2">
             Get in touch
@@ -86,7 +83,7 @@ export default function Contact() {
             Schedule a technical consultation.
           </h2>
           <p className="text-base text-secondary mt-space-3 max-w-2xl">
-            Discuss your system architecture with our software engineering team and receive a custom implementation plan.
+            Discuss Dynamic OMR, Employee Access Register, or your custom software needs with our team and receive a custom implementation plan.
           </p>
         </div>
 
@@ -111,7 +108,6 @@ export default function Contact() {
           </div>
         ) : (
           <div className="grid gap-space-8 lg:grid-cols-12">
-            {/* Contact Info Side */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -136,7 +132,7 @@ export default function Contact() {
                   </div>
                   <div className="flex items-center gap-space-2">
                     <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
-                    <span>Custom ERP & app architecture design</span>
+                    <span>Product & app architecture design</span>
                   </div>
                   <div className="flex items-center gap-space-2">
                     <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
@@ -176,7 +172,6 @@ export default function Contact() {
 
             </motion.div>
 
-            {/* Form Side */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -252,7 +247,8 @@ export default function Contact() {
                     onChange={(e) => setFormData({ ...formData, serviceType: e.target.value })}
                     className="w-full px-space-4 py-space-3 rounded-sm bg-bg-white border border-border-medium text-dark text-sm focus:border-primary focus:outline-none cursor-pointer"
                   >
-                    <option value="Custom ERP Systems">Custom ERP Systems</option>
+                    <option value="Dynamic OMR Application">Dynamic OMR Application</option>
+                    <option value="Employee Access Register">Employee Access Register</option>
                     <option value="Custom Windows Applications">Custom Windows Applications</option>
                     <option value="Custom Mobile Applications">Custom Mobile Applications (iOS & Android)</option>
                     <option value="Custom Web Applications">Custom Web Applications & Portals</option>

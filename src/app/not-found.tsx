@@ -9,7 +9,7 @@ export default function NotFound() {
         <p className="text-base text-secondary leading-relaxed">
           The link you followed may be broken, or the page may have moved.
           Head back to the Automate Business Solutions homepage to explore our
-          custom ERP systems, apps and WhatsApp AI automation.
+          Dynamic OMR application, Employee Access Register, apps and WhatsApp AI automation.
         </p>
         <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link href="/" className="btn-primary">

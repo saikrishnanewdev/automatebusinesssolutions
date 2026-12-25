@@ -23,7 +23,7 @@ export default function Footer() {
           <div className="lg:col-span-4 space-y-space-3">
             <Logo size="md" onDark />
             <p className="text-sm text-secondary leading-relaxed">
-              Automate Business Solutions engineers custom ERP systems, native Windows & mobile applications, web portals, WhatsApp AI chatbots, and process automation to eliminate manual business work.
+              Automate Business Solutions builds Dynamic OMR for colleges and schools, Employee Access Register for employee account access management, native Windows & mobile applications, web portals, WhatsApp AI chatbots, and process automation to eliminate manual business work.
             </p>
           </div>
 
