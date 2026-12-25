@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import {
@@ -136,6 +137,16 @@ export default function DynamicOmrPage() {
             <BadgeCheck className="w-4 h-4 text-accent shrink-0" />
             Windows application with lifetime license. Contact us for pricing and demo.
           </p>
+          <div className="mt-10 relative w-full max-w-4xl aspect-video rounded-sm overflow-hidden border border-border-medium">
+            <Image
+              src="/images/dynamic-omr.svg"
+              alt="Dynamic OMR sheet with results and analysis"
+              fill
+              sizes="(max-width: 768px) 100vw, 896px"
+              className="object-cover"
+              priority
+            />
+          </div>
         </div>
       </section>
 

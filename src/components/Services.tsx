@@ -22,7 +22,7 @@ const services = [
     title: 'Dynamic OMR application',
     description: 'Generate OMR sheets, scan answer sheets, and get results with analysis for Standard, JEE Main, NEET, and custom patterns.',
     benefit: 'Fast, accurate exam results for colleges & schools',
-    image: '/images/windows_apps.jpg',
+    image: '/images/dynamic-omr.svg',
     href: '/dynamic-omr',
     cta: 'Explore Dynamic OMR'
   },
