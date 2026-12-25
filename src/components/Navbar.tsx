@@ -8,6 +8,7 @@ import { motion } from 'framer-motion';
 const navLinks = [
   { name: 'Services', href: '/#services' },
   { name: 'Employee Access Register', href: '/employee-access-register' },
+  { name: 'Dynamic OMR', href: '/dynamic-omr' },
   { name: 'Clients', href: '/#clients' },
   { name: 'Founders', href: '/#founders' },
   { name: 'Contact', href: '/#contact' },

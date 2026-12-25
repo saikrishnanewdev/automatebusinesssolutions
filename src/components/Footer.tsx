@@ -7,6 +7,7 @@ import { ShieldCheck, Mail, MapPin, Globe, MessageSquare } from 'lucide-react';
 const links = [
   { name: 'Services', href: '/#services' },
   { name: 'Employee Access Register', href: '/employee-access-register' },
+  { name: 'Dynamic OMR', href: '/dynamic-omr' },
   { name: 'Clients', href: '/#clients' },
   { name: 'Founders', href: '/#founders' },
   { name: 'Contact us', href: '/#contact' },
