@@ -6,10 +6,11 @@ import { Menu, X, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const navLinks = [
-  { name: 'Services', href: '#services' },
-  { name: 'Clients', href: '#clients' },
-  { name: 'Founders', href: '#founders' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Services', href: '/#services' },
+  { name: 'Employee Access Register', href: '/employee-access-register' },
+  { name: 'Clients', href: '/#clients' },
+  { name: 'Founders', href: '/#founders' },
+  { name: 'Contact', href: '/#contact' },
 ];
 
 export default function Navbar() {
@@ -33,7 +34,7 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-space-6 sm:px-space-8 flex items-center justify-between h-20">
-        <a href="#hero" className="flex items-center space-x-space-2 group transition-transform duration-200 hover:scale-[1.01]">
+        <a href="/" className="flex items-center space-x-space-2 group transition-transform duration-200 hover:scale-[1.01]">
           <Logo size="md" />
         </a>
 
@@ -53,7 +54,7 @@ export default function Navbar() {
         {/* Desktop CTA Button */}
         <div className="hidden md:flex items-center space-x-space-4">
           <a
-            href="#contact"
+            href="/#contact"
             className="btn-primary"
           >
             <span>Request demo</span>
@@ -93,7 +94,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setMobileMenuOpen(false)}
             className="w-full btn-primary mt-space-4"
           >

@@ -5,10 +5,11 @@ import Logo from './Logo';
 import { ShieldCheck, Mail, MapPin, Globe, MessageSquare } from 'lucide-react';
 
 const links = [
-  { name: 'Services', href: '#services' },
-  { name: 'Clients', href: '#clients' },
-  { name: 'Founders', href: '#founders' },
-  { name: 'Contact us', href: '#contact' },
+  { name: 'Services', href: '/#services' },
+  { name: 'Employee Access Register', href: '/employee-access-register' },
+  { name: 'Clients', href: '/#clients' },
+  { name: 'Founders', href: '/#founders' },
+  { name: 'Contact us', href: '/#contact' },
 ];
 
 export default function Footer() {
@@ -98,8 +99,8 @@ export default function Footer() {
           <div className="flex items-center space-x-space-4">
             <a href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</a>
             <a href="/terms" className="hover:text-primary transition-colors">Terms</a>
-            <a href="#contact" className="hover:text-primary transition-colors">Contact</a>
-            <a href="#services" className="hover:text-primary transition-colors">Services</a>
+            <a href="/#contact" className="hover:text-primary transition-colors">Contact</a>
+            <a href="/#services" className="hover:text-primary transition-colors">Services</a>
           </div>
         </div>
       </div>
