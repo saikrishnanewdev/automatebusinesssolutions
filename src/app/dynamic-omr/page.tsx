@@ -15,7 +15,7 @@ export const metadata = {
 };
 
 const whatsapp =
-  'https://wa.me/917842656255?text=' +
+  'https://wa.me/17376677249?text=' +
   encodeURIComponent(
     'Hello Automate Business Solutions, I want a demo of Dynamic OMR Generation for my college/school.'
   );
@@ -255,7 +255,7 @@ export default function DynamicOmrPage() {
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary">
               <MessageSquare className="w-5 h-5" />
-              <span>WhatsApp +91 78426 56255</span>
+              <span>WhatsApp +1 737 667 7249</span>
             </a>
             <a
               href="mailto:contact@automatebusinesssolutions.de5.net?subject=Dynamic%20OMR%20Generation%20Pricing"
@@ -296,7 +296,7 @@ export default function DynamicOmrPage() {
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="btn-primary">
               <MessageSquare className="w-5 h-5" />
-              <span>WhatsApp +91 78426 56255</span>
+              <span>WhatsApp +1 737 667 7249</span>
             </a>
             <Link
               href="/#contact"
