@@ -34,7 +34,9 @@ export default function Founders() {
           </p>
         </div>
 
-        {/* Two cards side by side on every screen, each a compact horizontal row */}
+        {/* Two cards side by side on every screen. On phones the avatar sits
+            above the text so the full name, role and qualification stay
+            visible — no truncation, no awkward hyphen breaks. */}
         <div className="grid grid-cols-2 gap-space-4 sm:gap-space-6 max-w-3xl">
           {founders.map((founder, index) => (
             <motion.div
@@ -43,19 +45,19 @@ export default function Founders() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: index * 0.05 }}
-              className="card-token p-space-4 sm:p-space-6"
+              className="card-token h-full p-space-5 sm:p-space-6"
             >
-              <div className="flex items-center gap-space-3 sm:gap-space-4">
-                <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-dark text-bg-white flex items-center justify-center shrink-0 text-sm sm:text-lg font-bold">
+              <div className="flex flex-col items-start gap-space-3 sm:flex-row sm:items-center sm:gap-space-4">
+                <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-dark text-bg-white flex items-center justify-center shrink-0 text-sm sm:text-[20px] font-bold">
                   {founder.initials}
                 </div>
                 <div className="min-w-0">
-                  <h3 className="font-semibold text-dark text-sm sm:text-base truncate">
+                  <h3 className="font-semibold text-dark text-base leading-snug">
                     {founder.name}
                   </h3>
-                  <p className="text-xs sm:text-sm text-secondary truncate">{founder.role}</p>
-                  <p className="text-xs text-accent font-medium mt-0.5">
-                    {founder.qualification} &middot; Co-founder
+                  <p className="text-sm text-secondary leading-snug">{founder.role}</p>
+                  <p className="text-xs text-accent font-medium mt-1">
+                    {founder.qualification} &middot; Co&#8209;founder
                   </p>
                 </div>
               </div>
