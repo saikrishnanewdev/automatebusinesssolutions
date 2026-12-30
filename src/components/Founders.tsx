@@ -11,10 +11,10 @@ const founders = [
     initials: 'SK',
   },
   {
-    name: 'Charan',
+    name: 'Charan Dasari',
     qualification: 'M.C.A.',
     role: 'Business Analyst',
-    initials: 'C',
+    initials: 'CD',
   },
 ];
 
