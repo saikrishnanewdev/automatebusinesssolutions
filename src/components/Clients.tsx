@@ -10,7 +10,7 @@ const clients = [
   { name: 'Syam Institutions', note: 'Windows application for exam papers correction', link: null as string | null },
   { name: 'Transocean', note: 'Application Support', link: null as string | null },
   { name: 'GLR Cameras', note: 'Mobile applications', link: null as string | null },
-  { name: 'Karthikeya Constructions', note: 'Website', link: 'https://client-five-zeta-57.vercel.app/' },
+  { name: 'Karthikeyaa Constructions', note: 'Website', link: 'https://karthikeyaaconstructions.us.ci/' },
 ];
 
 export default function Clients() {
